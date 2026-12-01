@@ -260,7 +260,14 @@ plugins:
   - source: "@quartz-community/obsidian-plugin-excalidraw"
     enabled: true
     order: 50
-    options: {}
+    options: 
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
+    layout:
+      byPageType:
+        excalidraw:
+          template: default  
 layout:
   groups:
     toolbar:
